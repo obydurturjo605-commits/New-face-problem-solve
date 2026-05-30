@@ -1,0 +1,6 @@
+{
+  "name": "Anonymous Chat Room",
+  "description": "A fully secure and anonymous real-time public message board where everyone can chat without usernames, profiles, or tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
